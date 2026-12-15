@@ -1,0 +1,11 @@
+.git
+.gitignore
+**/node_modules
+**/dist
+.deploy-cli
+.screenshots
+.trae-html-share-packages
+.pnpm-store
+docs
+*.docx
+*.log
