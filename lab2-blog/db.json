@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "我的第一篇博客",
+      "category": "技术",
+      "summary": "Query 三态",
+      "content": "TanStack Query 的 pending / error / success 三态演示。",
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "id": "2",
+      "title": "乐观更新初体验",
+      "category": "随笔",
+      "summary": "先秒出、失败回滚",
+      "content": "useMutation 的 onMutate / onError / onSettled 三步。",
+      "publishedAt": "2026-09-03"
+    },
+    {
+      "id": "3",
+      "title": "json-server 真好用",
+      "category": "技术",
+      "summary": "一条命令起 REST 服务",
+      "content": "json-server db.json --port 3000 --delay 500，数据落盘 db.json。",
+      "publishedAt": "2026-09-05"
+    },
+    {
+      "title": "乐观更新文章 12:34:45",
+      "category": "随笔",
+      "summary": "先秒出、失败回滚",
+      "content": "这条来自 TanStack Query 的乐观插入。",
+      "publishedAt": "2026-10-26",
+      "id": "rfyY2_T"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.screenshots/
+~$*.docx
+*.local
+.DS_Store
+
+# 本地运行日志与缓存
+.dev-*.log
+.json-server.log
+.pnpm-store/
+.trae-html-share-packages/
