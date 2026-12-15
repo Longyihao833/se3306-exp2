@@ -11,3 +11,4 @@ dist/
 .pnpm-store/
 .trae-html-share-packages/
 .deploy-cli/
+.deploy-src/

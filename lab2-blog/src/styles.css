@@ -442,6 +442,23 @@ textarea {
   flex: 1;
 }
 
+/* 云托管返回内容展示 */
+.code-block {
+  margin: 6px 0 0;
+  padding: 12px 14px;
+  max-height: 320px;
+  overflow: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: "Cascadia Mono", Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
 /* ---------- AI 审查面板 ---------- */
 .review-panel {
   background: #fff;

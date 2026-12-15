@@ -5,6 +5,7 @@ import CategoryFilter from './CategoryFilter.jsx'
 import PostList from './PostList.jsx'
 import PostDetail from './PostDetail.jsx'
 import RemotePosts from './RemotePosts.jsx'
+import CloudRunPanel from './CloudRunPanel.jsx'
 import BlogPanelFixed from './ai-review/BlogPanel.fixed.jsx'
 import usePostStore from './usePostStore.js'
 import { listPosts } from './api/posts.js'
@@ -12,6 +13,7 @@ import { listPosts } from './api/posts.js'
 const TABS = [
   { id: 'local', label: '我的博客（Zustand）' },
   { id: 'remote', label: '远程文章（Query）' },
+  { id: 'cloudrun', label: '云托管 exp2' },
   { id: 'review', label: 'AI 审查示例' },
 ]
 
@@ -110,6 +112,8 @@ export default function App() {
       )}
 
       {tab === 'remote' && <RemotePosts />}
+
+      {tab === 'cloudrun' && <CloudRunPanel />}
 
       {tab === 'review' && <BlogPanelFixed />}
     </div>
